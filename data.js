@@ -1,14 +1,14 @@
 export const userData = [
   { name: "Shubham", phoneNumber: "9837408959", message: "Wishing you a fantastic New Year!" },
-  { name: "Deepyanti", phoneNumber: "9821884795", message: "Cheers to 2026 and beyond Aur bdi ho ja!" },
+  { name: "Deepyanti", phoneNumber: "9821884795", message: "Cheers to 2027 and beyond Aur bdi ho ja!" },
   { name: "Mohit", phoneNumber: "9319285125", message: "May this year bring you happiness!" },
   { name: "Ankita", phoneNumber: "7496854804", message: "Have a joyful and prosperous New Year!" },
-  { name: "Chandan", phoneNumber: "9661635126", message: "Wishing you peace and success in 2026!" },
+  { name: "Chandan", phoneNumber: "9661635126", message: "Wishing you peace and success in 2027!" },
   { name: "Kashifa", phoneNumber: "7703995614", message: "Here's to another year of greatness!" },
-  { name: "Devesh", phoneNumber: "9654213368", message: "May 2026 be your best year yet!" },
+  { name: "Devesh", phoneNumber: "9654213368", message: "May 2027 be your best year yet!" },
   { name: "Prince", phoneNumber: "8287675781", message: "New adventures await you this year!" },
   { name: "Saroz", phoneNumber: "8294393195", message: "Happy New Year! Stay amazing!" },
-  { name: "Smriti", phoneNumber: "8595267605", message: "Wishing you endless joy in 2026!" },
+  { name: "Jyoti Rani", phoneNumber: "9871187525", message: "Wishing you endless joy in 2027!" },
  
   { name: "Rohit", phoneNumber: "9540684908", message: "May this year be filled with love and laughter! And You paas the c Exam with good marks and make me feel proud 😁" },
   { name: "krishna", phoneNumber: "9311987983", message: "Wishing you a year full of exciting possibilities!" },
